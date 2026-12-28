@@ -1,6 +1,6 @@
 # THNT: Temporal Higher-Order Neighborhood-Aware Nonnegative Tensor Factorization
 
-Official implementation of **Temporal Higher-Order Neighborhood-Aware Nonnegative Tensor Factorization for Dynamic Community Detection (THNT)** with sparse CSR storage and matrix-free optimization.
+Official implementation of **Temporal Higher-Order Neighborhood-Aware Nonnegative Tensor Factorization for Dynamic Community Detection (THNT).
 
 ## Repository Structure
 
